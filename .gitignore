@@ -1,9 +1,0 @@
-.mcp.json
-.claude/
-node_modules/
-.env
-*.log
-generate_dashboard.js
-generate_dashboard.py
-serve.js
-output.log
