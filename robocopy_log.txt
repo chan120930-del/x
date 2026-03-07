@@ -1,0 +1,34 @@
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Windows の堅牢性の高いファイル コピー                              
+-------------------------------------------------------------------------------
+
+  開始: 2026年3月7日 23:54:04
+   コピー元 : c:\Users\reo93\Downloads\control-psychology-v3\control-psychology-v3\awesome-claude-skills-temp-3\composio-skills\twitter-automation\
+     コピー先 : c:\Users\reo93\Downloads\control-psychology-v3\control-psychology-v3\skills\twitter-automation\
+
+    ファイル: *.*
+	    
+  オプション: *.* /S /E /DCOPY:DA /COPY:DAT /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+2026/03/07 23:54:04 エラー 2 (0x00000002) コピー元ディレクトリにアクセスしています c:\Users\reo93\Downloads\control-psychology-v3\control-psychology-v3\awesome-claude-skills-temp-3\composio-skills\twitter-automation\
+指定されたファイルが見つかりません。
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Windows の堅牢性の高いファイル コピー                              
+-------------------------------------------------------------------------------
+
+  開始: 2026年3月7日 23:54:18
+   コピー元 : c:\Users\reo93\Downloads\control-psychology-v3\control-psychology-v3\awesome-claude-skills-temp-3\composio-skills\tiktok-automation\
+     コピー先 : c:\Users\reo93\Downloads\control-psychology-v3\control-psychology-v3\skills\tiktok-automation\
+
+    ファイル: *.*
+	    
+  オプション: *.* /S /E /DCOPY:DA /COPY:DAT /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+2026/03/07 23:54:18 エラー 2 (0x00000002) コピー元ディレクトリにアクセスしています c:\Users\reo93\Downloads\control-psychology-v3\control-psychology-v3\awesome-claude-skills-temp-3\composio-skills\tiktok-automation\
+指定されたファイルが見つかりません。
